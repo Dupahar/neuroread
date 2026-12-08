@@ -1,0 +1,3 @@
+train (33556, 52) pos 1577
+VAL {"auroc": 0.6785694269300826, "auprc": 0.08754890504210029} {"threshold": 0.775, "event_sensitivity": 0.21052631578947367, "seizures": 19, "detected": 4, "false_alarms": 18, "fa_per_hour": 0.8982160431365483, "hours": 20.03972222222222}
+TEST {"auroc": 0.9180370563285959, "auprc": 0.5117935821026831} {"threshold": 0.775, "event_sensitivity": 0.8823529411764706, "seizures": 34, "detected": 30, "false_alarms": 124, "fa_per_hour": 2.0972811456116363, "hours": 59.124166666666675}

@@ -1,0 +1,188 @@
+{
+ "name": "NeuroRead seizure detector",
+ "version": "1.0.0",
+ "task": "seizure",
+ "tasks": [
+  "seizure"
+ ],
+ "backbone": "MannasAI/pratibha-1-medium-400M",
+ "backbone_revision": "84679fc67b0b2bf37403d8d952cf3196944d6d5d",
+ "backbone_licence": "GPL-3.0",
+ "amp_feats": 2,
+ "win_s": 10.0,
+ "step_s": 5.0,
+ "k_smooth": 1,
+ "min_consec": 2,
+ "thresholds": {
+  "event": 0.81,
+  "high": 0.95,
+  "review": 0.81
+ },
+ "training": {
+  "dataset": "CHB-MIT Scalp EEG Database v1.0.0 (PhysioNet, ODC-BY), subset",
+  "split": {
+   "test": [
+    "chb03",
+    "chb05",
+    "chb08",
+    "chb10",
+    "chb19",
+    "chb23"
+   ],
+   "val": [
+    "chb02",
+    "chb14",
+    "chb20"
+   ]
+  },
+  "train_patients": [
+   "chb01",
+   "chb04",
+   "chb06",
+   "chb07",
+   "chb09",
+   "chb11",
+   "chb12",
+   "chb13",
+   "chb15",
+   "chb16",
+   "chb17",
+   "chb18",
+   "chb21",
+   "chb22",
+   "chb24"
+  ],
+  "epochs": 4,
+  "steps_per_epoch": 600,
+  "batch_size": 24,
+  "trainable_top": 8,
+  "amp_feats": 2,
+  "select": "auprc",
+  "lr_backbone": 2e-05,
+  "lr_head": 0.001,
+  "trainable_params_m": 102.36,
+  "seed": 7,
+  "minutes": 53.0
+ },
+ "metrics": {
+  "val": {
+   "auroc": 0.851694851316541,
+   "auprc": 0.4534111161611145,
+   "operating_point": {
+    "threshold": 0.81,
+    "k_smooth": 1,
+    "min_consec": 2,
+    "event_sensitivity": 0.5789473684210527,
+    "seizures": 19,
+    "detected": 11,
+    "false_alarms": 18,
+    "fa_per_hour": 0.8982160431365483,
+    "hours": 20.03972222222222
+   }
+  },
+  "test": {
+   "auroc": 0.9182147681850633,
+   "auprc": 0.38224130945382667,
+   "operating_point": {
+    "threshold": 0.81,
+    "k_smooth": 1,
+    "min_consec": 2,
+    "event_sensitivity": 0.9705882352941176,
+    "seizures": 34,
+    "detected": 33,
+    "false_alarms": 512,
+    "fa_per_hour": 8.65974150446095,
+    "hours": 59.124166666666675
+   },
+   "windows": 42523,
+   "pos_windows": 604,
+   "urgent_point": {
+    "threshold": 0.95,
+    "k_smooth": 1,
+    "min_consec": 2,
+    "event_sensitivity": 0.8529411764705882,
+    "seizures": 34,
+    "detected": 29,
+    "false_alarms": 157,
+    "fa_per_hour": 2.6554285472663457,
+    "hours": 59.124166666666675
+   },
+   "per_patient": {
+    "chb03": {
+     "detected": 7,
+     "seizures": 7,
+     "false_alarms": 4,
+     "fa_per_hour": 0.44
+    },
+    "chb05": {
+     "detected": 5,
+     "seizures": 5,
+     "false_alarms": 149,
+     "fa_per_hour": 21.28
+    },
+    "chb08": {
+     "detected": 5,
+     "seizures": 5,
+     "false_alarms": 3,
+     "fa_per_hour": 0.43
+    },
+    "chb10": {
+     "detected": 7,
+     "seizures": 7,
+     "false_alarms": 347,
+     "fa_per_hour": 19.25
+    },
+    "chb19": {
+     "detected": 3,
+     "seizures": 3,
+     "false_alarms": 6,
+     "fa_per_hour": 1.22
+    },
+    "chb23": {
+     "detected": 6,
+     "seizures": 7,
+     "false_alarms": 3,
+     "fa_per_hour": 0.23
+    }
+   }
+  },
+  "history": [
+   {
+    "epoch": 0,
+    "val_auroc": 0.8108648322393595,
+    "val_auprc": 0.33768017133080297,
+    "val_threshold": 0.45,
+    "val_event_sensitivity": 0.42105263157894735,
+    "val_fa_per_hour": 0.9481169344219121
+   },
+   {
+    "epoch": 1,
+    "val_auroc": 0.8267632920533299,
+    "val_auprc": 0.4156037992996853,
+    "val_threshold": 0.775,
+    "val_event_sensitivity": 0.5263157894736842,
+    "val_fa_per_hour": 0.8982160431365483
+   },
+   {
+    "epoch": 2,
+    "val_auroc": 0.8668294155053297,
+    "val_auprc": 0.4069291700010307,
+    "val_threshold": 0.8,
+    "val_event_sensitivity": 0.47368421052631576,
+    "val_fa_per_hour": 0.9481169344219121
+   },
+   {
+    "epoch": 3,
+    "val_auroc": 0.851694851316541,
+    "val_auprc": 0.4534111161611145,
+    "val_threshold": 0.625,
+    "val_event_sensitivity": 0.5263157894736842,
+    "val_fa_per_hour": 0.8982160431365483
+   }
+  ]
+ },
+ "intended_use": "Decision support: prioritise and annotate routine scalp EEG for neurologist review. Not a diagnostic device. Validated only on CHB-MIT (paediatric, Boston); not yet on Indian clinical data.",
+ "created": "2026-12-06T20:27:54.135660+00:00",
+ "weights_sha256": "26be497cd762aa6ce6e78427f9c34e94704317a240e1d69686e2938705c8d41d",
+ "postproc_tuned_on": "validation patients only"
+}

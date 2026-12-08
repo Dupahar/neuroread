@@ -1,0 +1,61 @@
+{'train': (123, 145), 'val': (22, 19), 'test': (42, 34)} train(full-montage): 121
+train windows: 70086 (pos 7869)
+trainable params: 38.5M on cuda
+ep 0 step 100/4800 loss 0.1784 59s
+ep 0 step 200/4800 loss 0.1308 84s
+ep 0 step 300/4800 loss 0.0954 109s
+ep 0 step 400/4800 loss 0.0924 134s
+ep 0 step 500/4800 loss 0.0737 159s
+ep 0 step 600/4800 loss 0.0554 185s
+VAL {"epoch": 0, "val_auroc": 0.9226735538526207, "val_auprc": 0.39115768505305765, "val_threshold": 0.75, "val_event_sensitivity": 0.42105263157894735, "val_fa_per_hour": 0.8483151518511846}
+ep 1 step 700/4800 loss 0.0533 246s
+ep 1 step 800/4800 loss 0.0461 272s
+ep 1 step 900/4800 loss 0.0395 297s
+ep 1 step 1000/4800 loss 0.0359 322s
+ep 1 step 1100/4800 loss 0.0342 348s
+ep 1 step 1200/4800 loss 0.0269 373s
+VAL {"epoch": 1, "val_auroc": 0.8097881031676744, "val_auprc": 0.22301164584858954, "val_threshold": 0.65, "val_event_sensitivity": 0.2631578947368421, "val_fa_per_hour": 0.6487115867097294}
+ep 2 step 1300/4800 loss 0.0266 432s
+ep 2 step 1400/4800 loss 0.0202 457s
+ep 2 step 1500/4800 loss 0.0180 482s
+ep 2 step 1600/4800 loss 0.0206 508s
+ep 2 step 1700/4800 loss 0.0245 533s
+ep 2 step 1800/4800 loss 0.0198 558s
+VAL {"epoch": 2, "val_auroc": 0.8989402463866525, "val_auprc": 0.3574876691692112, "val_threshold": 0.9, "val_event_sensitivity": 0.21052631578947367, "val_fa_per_hour": 0.0}
+ep 3 step 1900/4800 loss 0.0155 617s
+ep 3 step 2000/4800 loss 0.0123 642s
+ep 3 step 2100/4800 loss 0.0150 667s
+ep 3 step 2200/4800 loss 0.0137 691s
+ep 3 step 2300/4800 loss 0.0107 717s
+ep 3 step 2400/4800 loss 0.0101 743s
+VAL {"epoch": 3, "val_auroc": 0.84519810090428, "val_auprc": 0.31976355347076313, "val_threshold": 0.9, "val_event_sensitivity": 0.21052631578947367, "val_fa_per_hour": 0.5489098041390017}
+ep 4 step 2500/4800 loss 0.0087 802s
+ep 4 step 2600/4800 loss 0.0105 827s
+ep 4 step 2700/4800 loss 0.0112 851s
+ep 4 step 2800/4800 loss 0.0072 876s
+ep 4 step 2900/4800 loss 0.0082 901s
+ep 4 step 3000/4800 loss 0.0075 927s
+VAL {"epoch": 4, "val_auroc": 0.8690445780924974, "val_auprc": 0.3425163571392056, "val_threshold": 0.75, "val_event_sensitivity": 0.2631578947368421, "val_fa_per_hour": 0.6986124779950932}
+ep 5 step 3100/4800 loss 0.0059 986s
+ep 5 step 3200/4800 loss 0.0061 1012s
+ep 5 step 3300/4800 loss 0.0049 1036s
+ep 5 step 3400/4800 loss 0.0053 1061s
+ep 5 step 3500/4800 loss 0.0050 1087s
+ep 5 step 3600/4800 loss 0.0085 1112s
+VAL {"epoch": 5, "val_auroc": 0.8491962255203114, "val_auprc": 0.3190798653501021, "val_threshold": 0.7, "val_event_sensitivity": 0.2631578947368421, "val_fa_per_hour": 0.4491080215682742}
+ep 6 step 3700/4800 loss 0.0021 1171s
+ep 6 step 3800/4800 loss 0.0035 1196s
+ep 6 step 3900/4800 loss 0.0051 1221s
+ep 6 step 4000/4800 loss 0.0033 1245s
+ep 6 step 4100/4800 loss 0.0027 1271s
+ep 6 step 4200/4800 loss 0.0013 1296s
+VAL {"epoch": 6, "val_auroc": 0.8517641004084888, "val_auprc": 0.31421502964213044, "val_threshold": 0.7, "val_event_sensitivity": 0.2631578947368421, "val_fa_per_hour": 0.5988106954243656}
+ep 7 step 4300/4800 loss 0.0032 1355s
+ep 7 step 4400/4800 loss 0.0023 1380s
+ep 7 step 4500/4800 loss 0.0037 1405s
+ep 7 step 4600/4800 loss 0.0010 1429s
+ep 7 step 4700/4800 loss 0.0032 1454s
+ep 7 step 4800/4800 loss 0.0045 1479s
+VAL {"epoch": 7, "val_auroc": 0.8622296051993404, "val_auprc": 0.3184518519418224, "val_threshold": 0.725, "val_event_sensitivity": 0.2631578947368421, "val_fa_per_hour": 0.6487115867097294}
+TEST {"auroc": 0.8238816258539609, "auprc": 0.09223322342017341} {"threshold": 0.75, "event_sensitivity": 0.8529411764705882, "seizures": 34, "detected": 29, "false_alarms": 293, "fa_per_hour": 4.9556723843887855, "hours": 59.124166666666675}
+saved models\bundles\seizure-manas1-small

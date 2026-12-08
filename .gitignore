@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+var/
+data/
+models/manas1-*/
+models/bundles/*/weights.safetensors
+frontend/node_modules/
+frontend/dist/
+.env
+*.part

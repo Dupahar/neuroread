@@ -1,0 +1,82 @@
+{
+ "model": "Hand-crafted features + HistGradientBoosting",
+ "val": {
+  "operating_point": {
+   "threshold": 0.73,
+   "k_smooth": 3,
+   "min_consec": 3,
+   "event_sensitivity": 0.2631578947368421,
+   "seizures": 19,
+   "detected": 5,
+   "false_alarms": 18,
+   "fa_per_hour": 0.8982160431365483,
+   "hours": 20.03972222222222
+  }
+ },
+ "test": {
+  "auroc": 0.9180373327999806,
+  "auprc": 0.5117850902671595,
+  "windows": 42523,
+  "pos_windows": 604,
+  "operating_point": {
+   "threshold": 0.73,
+   "k_smooth": 3,
+   "min_consec": 3,
+   "event_sensitivity": 0.8529411764705882,
+   "seizures": 34,
+   "detected": 29,
+   "false_alarms": 113,
+   "fa_per_hour": 1.911232011726733,
+   "hours": 59.124166666666675
+  },
+  "urgent_point": {
+   "threshold": 0.86,
+   "k_smooth": 3,
+   "min_consec": 3,
+   "event_sensitivity": 0.7352941176470589,
+   "seizures": 34,
+   "detected": 25,
+   "false_alarms": 25,
+   "fa_per_hour": 0.4228389406475073,
+   "hours": 59.124166666666675
+  },
+  "per_patient": {
+   "chb03": {
+    "detected": 5,
+    "seizures": 7,
+    "false_alarms": 0,
+    "fa_per_hour": 0.0
+   },
+   "chb05": {
+    "detected": 5,
+    "seizures": 5,
+    "false_alarms": 30,
+    "fa_per_hour": 4.28
+   },
+   "chb08": {
+    "detected": 5,
+    "seizures": 5,
+    "false_alarms": 4,
+    "fa_per_hour": 0.57
+   },
+   "chb10": {
+    "detected": 6,
+    "seizures": 7,
+    "false_alarms": 77,
+    "fa_per_hour": 4.27
+   },
+   "chb19": {
+    "detected": 3,
+    "seizures": 3,
+    "false_alarms": 0,
+    "fa_per_hour": 0.0
+   },
+   "chb23": {
+    "detected": 5,
+    "seizures": 7,
+    "false_alarms": 2,
+    "fa_per_hour": 0.15
+   }
+  }
+ }
+}

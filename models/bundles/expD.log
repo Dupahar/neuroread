@@ -1,0 +1,33 @@
+{'train': (123, 145), 'val': (22, 19), 'test': (42, 34)} train(full-montage): 121
+train windows: 70086 (pos 7869)
+trainable params: 13.1M on cuda
+ep 0 step 100/2400 loss 0.1868 58s
+ep 0 step 200/2400 loss 0.1287 91s
+ep 0 step 300/2400 loss 0.0927 128s
+ep 0 step 400/2400 loss 0.0878 164s
+ep 0 step 500/2400 loss 0.0546 198s
+ep 0 step 600/2400 loss 0.0455 230s
+VAL {"epoch": 0, "val_auroc": 0.8610526400879491, "val_auprc": 0.47373698720040985, "val_threshold": 0.425, "val_event_sensitivity": 0.6842105263157895, "val_fa_per_hour": 0.8483151518511846}
+ep 1 step 700/2400 loss 0.0483 306s
+ep 1 step 800/2400 loss 0.0349 322s
+ep 1 step 900/2400 loss 0.0341 337s
+ep 1 step 1000/2400 loss 0.0382 352s
+ep 1 step 1100/2400 loss 0.0275 367s
+ep 1 step 1200/2400 loss 0.0258 383s
+VAL {"epoch": 1, "val_auroc": 0.8137212899192723, "val_auprc": 0.4070213942051192, "val_threshold": 0.65, "val_event_sensitivity": 0.42105263157894735, "val_fa_per_hour": 0.9481169344219121}
+ep 2 step 1300/2400 loss 0.0228 430s
+ep 2 step 1400/2400 loss 0.0205 445s
+ep 2 step 1500/2400 loss 0.0210 460s
+ep 2 step 1600/2400 loss 0.0130 476s
+ep 2 step 1700/2400 loss 0.0156 491s
+ep 2 step 1800/2400 loss 0.0137 506s
+VAL {"epoch": 2, "val_auroc": 0.8122045461894137, "val_auprc": 0.5201467183482822, "val_threshold": 0.55, "val_event_sensitivity": 0.5789473684210527, "val_fa_per_hour": 0.24950445642681898}
+ep 3 step 1900/2400 loss 0.0114 553s
+ep 3 step 2000/2400 loss 0.0135 568s
+ep 3 step 2100/2400 loss 0.0112 583s
+ep 3 step 2200/2400 loss 0.0138 598s
+ep 3 step 2300/2400 loss 0.0079 613s
+ep 3 step 2400/2400 loss 0.0083 636s
+VAL {"epoch": 3, "val_auroc": 0.8452614220583955, "val_auprc": 0.5291755663690559, "val_threshold": 0.55, "val_event_sensitivity": 0.6842105263157895, "val_fa_per_hour": 0.5988106954243656}
+TEST {"auroc": 0.907498954543207, "auprc": 0.36370141721593424} {"threshold": 0.55, "event_sensitivity": 0.9117647058823529, "seizures": 34, "detected": 31, "false_alarms": 378, "fa_per_hour": 6.393324782590311, "hours": 59.124166666666675}
+saved models\bundles\seizure-manas1-small-D

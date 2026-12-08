@@ -1,0 +1,247 @@
+{
+ "name": "NeuroRead seizure detector (MANAS + EEG-feature ensemble)",
+ "version": "1.0.0",
+ "task": "seizure",
+ "tasks": [
+  "seizure"
+ ],
+ "backbone": "MannasAI/pratibha-1-small-40M",
+ "backbone_revision": "068ba0b45f62a16b2f734e96bad868cbbfe0a8c5",
+ "backbone_licence": "GPL-3.0",
+ "amp_feats": 2,
+ "win_s": 10.0,
+ "step_s": 5.0,
+ "k_smooth": 1,
+ "min_consec": 2,
+ "thresholds": {
+  "event": 0.55,
+  "high": 0.69,
+  "review": 0.4
+ },
+ "training": {
+  "dataset": "CHB-MIT Scalp EEG Database v1.0.0 (PhysioNet, ODC-BY), subset",
+  "split": {
+   "test": [
+    "chb03",
+    "chb05",
+    "chb08",
+    "chb10",
+    "chb19",
+    "chb23"
+   ],
+   "val": [
+    "chb02",
+    "chb14",
+    "chb20"
+   ]
+  },
+  "train_patients": [
+   "chb01",
+   "chb04",
+   "chb06",
+   "chb07",
+   "chb09",
+   "chb11",
+   "chb12",
+   "chb13",
+   "chb15",
+   "chb16",
+   "chb17",
+   "chb18",
+   "chb21",
+   "chb22",
+   "chb24"
+  ],
+  "epochs": 4,
+  "steps_per_epoch": 600,
+  "batch_size": 48,
+  "trainable_top": 4,
+  "amp_feats": 2,
+  "select": "auprc",
+  "lr_backbone": 3e-05,
+  "lr_head": 0.001,
+  "trainable_params_m": 13.14,
+  "seed": 7,
+  "minutes": 14.7
+ },
+ "metrics": {
+  "val": {
+   "auroc": 0.8160334551255106,
+   "auprc": 0.5390659741608393,
+   "windows": 14404,
+   "pos_windows": 130,
+   "operating_point": {
+    "threshold": 0.55,
+    "k_smooth": 1,
+    "min_consec": 2,
+    "event_sensitivity": 0.6842105263157895,
+    "seizures": 19,
+    "detected": 13,
+    "false_alarms": 12,
+    "fa_per_hour": 0.5988106954243656,
+    "hours": 20.03972222222222
+   }
+  },
+  "test": {
+   "auroc": 0.9256663236841661,
+   "auprc": 0.4746902899147772,
+   "windows": 42523,
+   "pos_windows": 604,
+   "operating_point": {
+    "threshold": 0.55,
+    "k_smooth": 1,
+    "min_consec": 2,
+    "event_sensitivity": 0.9117647058823529,
+    "seizures": 34,
+    "detected": 31,
+    "false_alarms": 458,
+    "fa_per_hour": 7.746409392662334,
+    "hours": 59.124166666666675
+   },
+   "urgent_point": {
+    "threshold": 0.69,
+    "k_smooth": 1,
+    "min_consec": 2,
+    "event_sensitivity": 0.9117647058823529,
+    "seizures": 34,
+    "detected": 31,
+    "false_alarms": 409,
+    "fa_per_hour": 6.917645068993219,
+    "hours": 59.124166666666675
+   },
+   "per_patient": {
+    "chb03": {
+     "detected": 7,
+     "seizures": 7,
+     "false_alarms": 1,
+     "fa_per_hour": 0.11
+    },
+    "chb05": {
+     "detected": 5,
+     "seizures": 5,
+     "false_alarms": 137,
+     "fa_per_hour": 19.56
+    },
+    "chb08": {
+     "detected": 5,
+     "seizures": 5,
+     "false_alarms": 9,
+     "fa_per_hour": 1.29
+    },
+    "chb10": {
+     "detected": 5,
+     "seizures": 7,
+     "false_alarms": 298,
+     "fa_per_hour": 16.53
+    },
+    "chb19": {
+     "detected": 3,
+     "seizures": 3,
+     "false_alarms": 7,
+     "fa_per_hour": 1.42
+    },
+    "chb23": {
+     "detected": 6,
+     "seizures": 7,
+     "false_alarms": 6,
+     "fa_per_hour": 0.46
+    }
+   }
+  },
+  "history": [
+   {
+    "epoch": 0,
+    "val_auroc": 0.8610526400879491,
+    "val_auprc": 0.47373698720040985,
+    "val_threshold": 0.425,
+    "val_event_sensitivity": 0.6842105263157895,
+    "val_fa_per_hour": 0.8483151518511846
+   },
+   {
+    "epoch": 1,
+    "val_auroc": 0.8137212899192723,
+    "val_auprc": 0.4070213942051192,
+    "val_threshold": 0.65,
+    "val_event_sensitivity": 0.42105263157894735,
+    "val_fa_per_hour": 0.9481169344219121
+   },
+   {
+    "epoch": 2,
+    "val_auroc": 0.8122045461894137,
+    "val_auprc": 0.5201467183482822,
+    "val_threshold": 0.55,
+    "val_event_sensitivity": 0.5789473684210527,
+    "val_fa_per_hour": 0.24950445642681898
+   },
+   {
+    "epoch": 3,
+    "val_auroc": 0.8452614220583955,
+    "val_auprc": 0.5291755663690559,
+    "val_threshold": 0.55,
+    "val_event_sensitivity": 0.6842105263157895,
+    "val_fa_per_hour": 0.5988106954243656
+   }
+  ]
+ },
+ "intended_use": "Decision support: prioritise and annotate routine scalp EEG for neurologist review. Not a diagnostic device. Validated only on CHB-MIT (paediatric, Boston); not yet on Indian clinical data.",
+ "created": "2026-12-06T19:34:32.265987+00:00",
+ "weights_sha256": "3e7ba80ba04d223192defce6124652844284ff87ee89c1af935623ac6236fa1e",
+ "ensemble": {
+  "w_manas": 0.75,
+  "feature_model": "hand-crafted EEG features + gradient boosting (pickle-free npz)",
+  "gbm_sha256": "e153f0a92399409054d1cde589548bf5187e90adb7385d8620bd90abbf00a7a0",
+  "weight_search": [
+   {
+    "w_manas": 0.0,
+    "val_auprc": 0.0875,
+    "val_auroc": 0.6786,
+    "val_sens": 0.263,
+    "val_fa_h": 0.898
+   },
+   {
+    "w_manas": 0.25,
+    "val_auprc": 0.2893,
+    "val_auroc": 0.7553,
+    "val_sens": 0.368,
+    "val_fa_h": 0.948
+   },
+   {
+    "w_manas": 0.4,
+    "val_auprc": 0.406,
+    "val_auroc": 0.7858,
+    "val_sens": 0.526,
+    "val_fa_h": 0.749
+   },
+   {
+    "w_manas": 0.5,
+    "val_auprc": 0.482,
+    "val_auroc": 0.7979,
+    "val_sens": 0.632,
+    "val_fa_h": 0.549
+   },
+   {
+    "w_manas": 0.6,
+    "val_auprc": 0.5193,
+    "val_auroc": 0.8057,
+    "val_sens": 0.684,
+    "val_fa_h": 0.848
+   },
+   {
+    "w_manas": 0.75,
+    "val_auprc": 0.5391,
+    "val_auroc": 0.816,
+    "val_sens": 0.684,
+    "val_fa_h": 0.599
+   },
+   {
+    "w_manas": 1.0,
+    "val_auprc": 0.5292,
+    "val_auroc": 0.8453,
+    "val_sens": 0.684,
+    "val_fa_h": 0.399
+   }
+  ],
+  "manas_bundle": "seizure-manas1-small-D"
+ },
+ "postproc_tuned_on": "validation patients only"
+}
