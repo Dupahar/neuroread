@@ -15,6 +15,7 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-0f2a43?style=for-the-badge&logo=pytorch&logoColor=ee4c2c)
 ![Docker](https://img.shields.io/badge/Docker-0f2a43?style=for-the-badge&logo=docker&logoColor=2496ed)
 
+[Video](#-launch-video) ·
 [Features](#-features) ·
 [Screenshots](#-screenshots) ·
 [Quick start](#-quick-start) ·
@@ -26,6 +27,26 @@
 </div>
 
 ---
+
+## 🎬 Launch video
+
+<div align="center">
+
+<a href="https://dupahar.github.io/neuroread/docs/launch-video/NeuroRead_Launch_Video.mp4">
+  <img src="docs/assets/launch-teaser.gif" alt="NeuroRead launch video teaser" width="88%"/>
+</a>
+
+**[▶ Watch the full launch video](https://dupahar.github.io/neuroread/docs/launch-video/NeuroRead_Launch_Video.mp4)** · 1 min · 1080p · [download](docs/launch-video/NeuroRead_Launch_Video.mp4)
+
+</div>
+
+<details>
+<summary><b>🎞️ The video at a glance</b></summary>
+<br/>
+<img src="docs/assets/storyboard.png" alt="Storyboard of the NeuroRead launch video, one frame every 4 seconds" width="100%"/>
+</details>
+
+## 🩺 What it does
 
 A clinic technician records a routine EEG and uploads it. NeuroRead **checks recording quality immediately**, and a
 fine-tuned **MANAS** EEG foundation model does an **AI first read**: it flags seizure-like segments and sets a priority.
