@@ -110,19 +110,9 @@ One-command local setup on Windows, or Docker Compose + Caddy with automatic HTT
 
 ## 🔄 How it works
 
-```mermaid
-flowchart LR
-    A["🏥 Technician<br/>uploads EDF"] --> B["🔒 Encrypted<br/>storage"]
-    B --> C["⚙️ Parse + 18-ch bipolar<br/>montage @ 200 Hz"]
-    C --> D{"✅ Quality<br/>check"}
-    D -- fix needed --> A
-    D -- good --> E["🧠 MANAS AI read<br/>10 s windows · 5 s step"]
-    E --> F["🚦 Events +<br/>priority"]
-    F --> G["📋 Neurologist<br/>worklist"]
-    G --> H["✍️ Report +<br/>2FA signature"]
-    H --> I["📄 PDF +<br/>verification code"]
-    I --> A
-```
+<div align="center">
+  <img src="docs/assets/pipeline.svg" alt="NeuroRead pipeline: clinic upload, encrypted storage, parse and montage, quality check, MANAS AI read, events and priority, neurologist worklist, signed report, PDF with verification code back to the clinic" width="100%"/>
+</div>
 
 ### Who does what
 
