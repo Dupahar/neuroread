@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f33"/>
+      <stop offset="1" stop-color="#123a5c"/>
+    </linearGradient>
+    <linearGradient id="trace" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="0.15" stop-color="#2dd4bf" stop-opacity="0.9"/>
+      <stop offset="0.85" stop-color="#2dd4bf" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <!-- faint EEG channels -->
+  <g fill="none" stroke="#2dd4bf" stroke-opacity="0.10" stroke-width="1.5">
+    <path d="M0 52 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"/>
+    <path d="M0 248 q15 6 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/>
+  </g>
+  <!-- main trace with a seizure-like burst -->
+  <path d="M40 222 h120 l10 -6 l10 6 l10 -4 l10 4 h60 l8 -18 l10 34 l10 -40 l10 46 l10 -30 l10 18 l8 -6 h80 l10 -4 l10 4 h70 l10 -8 l10 8 h120 l10 -5 l10 5 h120 l10 -4 l10 4 h220"
+        fill="none" stroke="url(#trace)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- logo mark -->
+  <g transform="translate(72 64) scale(3.2)">
+    <rect width="32" height="32" rx="7" fill="#0f2a43" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="0.6"/>
+    <path d="M4 17h5l2.5-6 4 12 3-9 2 3H28" fill="none" stroke="#2dd4bf" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="200" y="128" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff">Neuro<tspan fill="#2dd4bf">Read</tspan></text>
+  <text x="203" y="170" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="24" fill="#b6c8da">A neurologist-signed EEG report wherever there is an EEG machine.</text>
+</svg>
